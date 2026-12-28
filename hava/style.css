@@ -1,0 +1,213 @@
+body{
+    background-color: whitesmoke;
+}
+.imag img{
+    width: 1520px;
+}
+.imag{
+    position: relative;
+}
+.esar{
+    display: flex;
+    gap: 20px;
+    padding-top: 24px;
+   
+}
+.ab{
+    color: white;
+    
+}
+.ax{
+    color: white;
+    font-size: 28px;
+    padding-top: 20px;
+    padding-left: 70px;
+}
+.cro{
+    display: flex;
+    position: absolute;
+    margin-top: -400px;
+    margin-left: 80px;
+    gap: 910px;
+}
+.new{
+    position: absolute;
+    margin-top: -90px;
+    padding-left: 700px;
+    
+}
+.bl{
+    display: flex;
+    gap: 10px;
+    background-color: gainsboro;
+    width: 140px;
+    border-radius: 50px;
+    color: gray;
+    font-weight: bolder;
+}
+.bl img{
+    width: 45px;
+    height: 45px;
+    padding-top: 3px;
+    padding-left: 3px;
+}
+.mwvane{
+    height: 45px;
+    width: 180px;
+    background-color: hsl(176, 50%, 47%);
+    color: white;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+}
+.bat{
+    display: flex;
+    gap:260px;
+    padding-left: 60px;
+}
+.aee{
+    position: absolute;
+   
+    position: relative;
+    background-color: white;
+    width: 700px;
+    height: 250px;
+    text-align: center;
+    border-radius: 10px;
+}
+.mov{
+  position: relative;
+  margin-top: -70px;
+  padding-left: 370px;
+}
+.dab{
+    padding-top: 30px;
+    font-weight: bold;
+}
+.gra{
+    color: gray;
+}
+.tipi{
+    display: flex;
+    gap: 100px;
+}
+.xaz{
+    border: solid 8px hsl(176, 72%, 28%);
+    width: 400px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+}
+.iz{
+    border: solid 8px gainsboro;
+    width: 140px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.aha{
+    display: flex;
+}
+.tipi{
+    background-color: white;
+    height: 200px;
+    width: 700px;
+    position: relative;
+    border-radius: 10px;
+}
+.aha{
+    position: absolute;
+    margin: -50px;
+    padding-left: 100px;
+}
+.ful{
+    padding-left: 47px;
+}
+.atar{
+    padding-left: 370px;
+}
+.grak{
+    width: 700px;
+    color: gray;
+}
+.thi{
+    font-size: 25px;
+    color: black;
+    font-weight: 900;
+}
+.bambo{
+    display: flex;
+    gap: 232px;
+}
+.this{
+    font-size: 20px;
+}
+.greno{
+    color: hsl(176, 50%, 47%);
+}
+.grako{
+    width: 490px;
+    color: gray;
+}
+.daas{
+    display: flex;
+    gap: 7px;
+}
+.gras{
+     color: gray;
+     padding-top: 17px;
+}
+.boom{
+    height: 40px;
+    background-color:hsl(176, 50%, 47%) ;
+    color: white;
+    width: 140px;
+    font-weight: 500;
+    border-radius: 20px;
+    border: none;
+}
+.au{
+    display: flex;
+    gap: 265px;
+    padding-left: 20px;
+}
+.knas{
+    padding-top: 20px;
+}
+.yvelaa{
+    background-color: white;
+    height: 220px;    
+    width: 550px;
+    border: solid gray 1px;
+    border-radius: 10px;
+    
+}
+.bambo{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+.grako{
+    padding-left: 20px;
+}
+.booms{
+    height: 40px;
+    background-color: gray;
+    color: white;
+    width: 140px;
+    border-radius: 20px;
+    border: none;
+}
+.oi{
+    background-color: white;
+    height: 1000px;
+    width: 750px;
+    
+}
+.didi{
+    padding-top: 20px;
+    padding-left: 30px;
+}
+.dvijo{
+    padding-left: 100px;
+}
+.sarben{
+    padding-left: 340px;
+}

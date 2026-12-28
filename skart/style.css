@@ -1,0 +1,72 @@
+body{
+
+}
+.ima{
+    position: relative;
+}
+.ima img{
+    width: 100%;
+    border-radius: 10px;
+}
+.cha{
+    position: absolute;
+    margin-top: -270px;
+    margin-left: 600px;
+    text-align: center;
+}
+.as{
+    width: 400px;
+    padding-right: 150px;
+    height: 45px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: none;
+    color: gray;
+}
+.oas{
+    width: 50px;
+    height: 45px;
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: black;
+    color: white;
+}
+.esea{
+    display: flex;
+    gap: 0;
+}
+.of{
+    color: white;
+}
+.meore{
+    position: relative;
+}
+.meor img{
+    width: 100%;
+}
+.al{
+    color: gray;
+    font-size: 18px;
+    font-weight: bold;
+}
+.co{
+  font-size: 30px;
+  font-weight: bold;   
+}
+.axa{
+    display: flex;
+    gap: 100px;
+    position: absolute;
+    margin-top: -770px;
+    margin-left: 120px;
+    background-color: white;
+    width: 1230px;
+    padding-right: 40px;
+    height: 200px;
+    border-radius: 15px;
+}
+.fas{
+    padding-top: 40px;
+    padding-left: 30px;
+}
